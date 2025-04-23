@@ -1,6 +1,9 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import reviewImg from "../assets/UserImg/user1.JPG";
+
+import user2 from "../assets/UserImg/user2.JPG";
+import user3 from "../assets/UserImg/user3.JPG";
+import user4 from "../assets/UserImg/user4.JPG";
 import mark from "../assets/UserImg/mark.png"
 import star from "../assets/UserImg/stars.png";
 import demo1 from "../assets/HomeImg/demo01.jpg";
@@ -10,7 +13,8 @@ import pumb from "../assets/HomeImg/plumbingfront.webp"
 import elect from "../assets/HomeImg/electricianfront.webp"
 import carp from "../assets/HomeImg/carpenterfront.webp"
 import house from "../assets/HomeImg/housecleaningfront.webp"
-function Home () {
+import mbanner from "../assets/Mainbanner.jpg"
+function Home() {
 
     const navigate = useNavigate();
 
@@ -33,8 +37,16 @@ function Home () {
 
     return (<>
         {/* Top banner */}
-        <div className="w-full h-96 bg-[#6E260E] flex items-center justify-center">
-            <p className="text-[#EADDCA] text-5xl font-bold " >FIX DIY</p>
+        <div className="w-full h-1/2 bg-[#A5A7A4] flex items-center justify-center ">
+            <img src={mbanner} className="w-full  blur-sm  " />
+            <div className="bg-orange-200 w-full h-[400px] opacity-30 absolute bottom-28"></div>
+            <div className="absolute text-center text-white space-y-5">
+                <p className="text-9xl text-black font-semibold tracking-widest hover:cursor-default ">FIX DIY</p>
+                <p 
+                className="hover:cursor-default text-black font-bold text-3xl absolute text-nowrap top-28 left-1/2 transform -translate-x-1/2"
+                style={{wordSpacing:"0.8rem", letterSpacing:"0.8rem"}}
+                >Revolutionizing Home Repair</p>
+            </div>
         </div>
 
         <div className="mx-5 my-20 ">
@@ -48,7 +60,8 @@ function Home () {
                     onClick={() => { navigate('/plumbing') }}>
                     {/* Background Image with Blur */}
                     <div className="absolute inset-0 bg-cover bg-center"
-                        style={{ backgroundImage: `url(${pumb})`,
+                        style={{
+                            backgroundImage: `url(${pumb})`,
                             filter: 'blur(2px)', // Apply blur effect
                         }}
                     ></div>
@@ -61,12 +74,13 @@ function Home () {
                     {/* Text */}
                     <p className="text-white text-3xl relative z-10 font-bold">Plumber</p>
                 </div>
-                
+
                 <div className=" w-60 h-60 rounded-xl flex items-center justify-center cursor-pointer relative overflow-hidden"
                     onClick={() => { navigate('/electrician') }}>
                     {/* Background Image with Blur */}
                     <div className="absolute inset-0 bg-cover bg-center"
-                        style={{ backgroundImage: `url(${elect})`,
+                        style={{
+                            backgroundImage: `url(${elect})`,
                             filter: 'blur(2px)', // Apply blur effect
                         }}
                     ></div>
@@ -79,12 +93,13 @@ function Home () {
                     {/* Text */}
                     <p className="text-white text-3xl relative z-10 font-bold">Electrician</p>
                 </div>
-                
+
                 <div className=" w-60 h-60 rounded-xl flex items-center justify-center cursor-pointer relative overflow-hidden"
                     onClick={() => { navigate('/carpenting') }}>
                     {/* Background Image with Blur */}
                     <div className="absolute inset-0 bg-cover bg-center"
-                        style={{ backgroundImage: `url(${carp})`,
+                        style={{
+                            backgroundImage: `url(${carp})`,
                             filter: 'blur(2px)', // Apply blur effect
                         }}
                     ></div>
@@ -95,14 +110,15 @@ function Home () {
                     ></div>
 
                     {/* Text */}
-                    <p className="text-white text-3xl relative z-10 font-bold">Carpentern</p>
+                    <p className="text-white text-3xl relative z-10 font-bold">Carpenter</p>
                 </div>
-                
+
                 <div className=" w-60 h-60 rounded-xl flex items-center justify-center cursor-pointer relative overflow-hidden"
                     onClick={() => { navigate('/housecleaning') }}>
                     {/* Background Image with Blur */}
                     <div className="absolute inset-0 bg-cover bg-center"
-                        style={{ backgroundImage: `url(${house})`,
+                        style={{
+                            backgroundImage: `url(${house})`,
                             filter: 'blur(2px)', // Apply blur effect
                         }}
                     ></div>
@@ -117,13 +133,13 @@ function Home () {
                 </div>
 
             </div>
-              
-                
-              
+
+
+
 
             {/* FAQ */}
             <div className="flex justify-center mt-32">
-                <p className="text-4xl font-semibold">Frequently Aksed Question </p>
+                <p className="text-4xl font-semibold">Frequently Asked Problems </p>
             </div>
             <div className="grid grid-cols-2 bg-[#EFF3F4] w-full my-16 rounded-3xl p-5">
                 <div>
@@ -139,7 +155,7 @@ function Home () {
                                     initial={{ x: "5%" }}
                                     animate={{ x: 0 }}
                                     exit={{ x: "-0%" }}
-                                    transition={{ duration: 0.9 }}
+                                    transition={{ duration: 0.1 }}
                                     className="absolute"
                                 >
                                     {texts[currentIndex]}
@@ -160,49 +176,49 @@ function Home () {
 
                 <div className="w-60 h-72 rounded-lg border border-gray-300 shadow-xl p-2 ">
                     <div className="flex justify-center ">
-                        <img src={reviewImg} alt="" className="w-32 h-32 rounded-full mt-3" />
+                        <img src={user4} alt="" className="w-32 h-32 rounded-full mt-3" />
                     </div>
                     <div className="p-2 ">
-                        <p className="text-center text-xs">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nec odio vitae justo fringilla condimentum."</p>
+                        <p className="text-center text-xs">"FIXDIY saved me a ton of money! I followed their easy step-by-step guide to fix my leaky faucet, and it actually worked! Super helpful."</p>
                     </div>
                     <div className="flex justify-center">
                         <img src={star} className="w-1/2 items-center" />
                     </div>
 
                     <div className="mt-2" >
-                        <p className="text-end text-sm font-semibold">- kashish N.</p>
+                        <p className="text-end text-sm font-semibold">- Maya V</p>
                     </div>
                 </div>
 
                 <div className="w-60 h-72 rounded-lg border border-gray-300 shadow-xl p-2 ">
                     <div className="flex justify-center ">
-                        <img src={reviewImg} alt="" className="w-32 h-32 rounded-full mt-3" />
+                        <img src={user3} alt="" className="w-32 h-32 rounded-full mt-3" />
                     </div>
                     <div className="p-2 ">
-                        <p className="text-center text-xs">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nec odio vitae justo fringilla condimentum."</p>
+                        <p className="text-center text-xs">"I never thought I'd be fixing things around the house, but thanks to FIXDIY, I actually look forward to DIY now!"</p>
                     </div>
                     <div className="flex justify-center">
                         <img src={star} className="w-1/2 items-center" />
                     </div>
 
                     <div className="mt-2" >
-                        <p className="text-end text-sm font-semibold">- kashish N.</p>
+                        <p className="text-end text-sm font-semibold">- Shrey M</p>
                     </div>
                 </div>
 
                 <div className="w-60 h-72 rounded-lg border border-gray-300 shadow-xl p-2 ">
                     <div className="flex justify-center ">
-                        <img src={reviewImg} alt="" className="w-32 h-32 rounded-full mt-3" />
+                        <img src={user2} alt="" className="w-32 h-32 rounded-full mt-3" />
                     </div>
                     <div className="p-2 ">
-                        <p className="text-center text-xs">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nec odio vitae justo fringilla condimentum."</p>
+                        <p className="text-center text-xs">"What a lifesaver! I repaired my broken cabinet hinge with tools I already had at home. FIXDIY rocks!"</p>
                     </div>
                     <div className="flex justify-center">
                         <img src={star} className="w-1/2 items-center" />
                     </div>
 
                     <div className="mt-2" >
-                        <p className="text-end text-sm font-semibold">- kashish N.</p>
+                        <p className="text-end text-sm font-semibold">- Shubhi B</p>
                     </div>
                 </div>
 

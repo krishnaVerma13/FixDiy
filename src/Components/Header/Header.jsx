@@ -29,7 +29,7 @@ function Header() {
                             <a href="/about" className="text-lg hover:font-semibold">About Us</a>
                             <a onClick={() => setIsOpen(!Isopen)} className="text-lg hover:font-semibold hover:cursor-pointer">Services</a>
                             <a href="/contact" className="text-lg hover:font-semibold">Contact</a>
-                            <a href="/contact" className="text-lg hover:font-semibold">T & C </a>
+                            <a href="/termsandconduction" className="text-lg hover:font-semibold">T & C </a>
                         </div>
                             {Isopen && (
                                 <div className="absolute top-14 right-52  w-40 bg-white text-black rounded shadow-lg">

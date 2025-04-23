@@ -1,9 +1,9 @@
 import React from "react";
-import tap from "../../assets/HomeImg/Plumber/fixatap.webp"
-import shower from "../../assets/HomeImg/Plumber/cloggedshowerhead.webp"
-import sink from "../../assets/HomeImg/Plumber/Cloggedsink.webp"
-import sinkpipe from "../../assets/HomeImg/Plumber/changesinkpipe.webp"
-import slow from "../../assets/HomeImg/Plumber/SlowDrainage.webp"
+
+import loosenail from "../../assets/HomeImg/carpenter/loosenails.webp"
+import dant from "../../assets/HomeImg/carpenter/fixingdants.webp"
+import peel from "../../assets/HomeImg/carpenter/peelingfurnitures.webp"
+import loosejao from "../../assets/HomeImg/carpenter/loosejoints.webp"
 import { useNavigate } from "react-router-dom";
 
 function Carpenting() {
@@ -29,7 +29,7 @@ function Carpenting() {
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={tap} className="w-1/2 h-52 rounded-lg" />
+                        <img src={loosejao} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
 
@@ -47,7 +47,7 @@ function Carpenting() {
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={shower} className="w-1/2 h-52 rounded-lg" />
+                        <img src={dant} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
                 {/*Clogged Sink  */}
@@ -64,7 +64,7 @@ function Carpenting() {
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={sink} className="w-1/2 h-52 rounded-lg" />
+                        <img src={peel} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
 
@@ -73,7 +73,7 @@ function Carpenting() {
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
-                                <p className="text-4xl font-semibold">4. loose nails or Screws</p>
+                                <p className="text-4xl font-semibold">4. Loose nails or Screws</p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
                                 <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
@@ -82,7 +82,7 @@ function Carpenting() {
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={sinkpipe} className="w-1/2 h-52 rounded-lg" />
+                        <img src={loosenail} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
                 {/*Slow Drainage  */}
@@ -99,7 +99,7 @@ function Carpenting() {
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={slow} className="w-1/2 h-52 rounded-lg" />
+                        <img src={loosejao} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
             </div>

@@ -29,6 +29,14 @@ import Dants from "./Components/Fix-It-Yourself/carpenter/Dants";
 import Furnitures from "./Components/Fix-It-Yourself/carpenter/Furnitures";
 import LooseNails from "./Components/Fix-It-Yourself/carpenter/LooseNails";
 import CreakingSound from "./Components/Fix-It-Yourself/carpenter/CreakingSound";
+import Sport from "./Components/Fix-It-Yourself/housecleaning/Sport";
+import Laundry from "./Components/Fix-It-Yourself/housecleaning/Laundry";
+import Dermits from "./Components/Fix-It-Yourself/housecleaning/Dermits";
+import WaterStains from "./Components/Fix-It-Yourself/housecleaning/WaterStains";
+import HairEverywhere from "./Components/Fix-It-Yourself/housecleaning/HairEverywhere";
+import DirtyWindows from "./Components/Fix-It-Yourself/housecleaning/DirtyWindows";
+import TermsAndConduction from "./Pages/TermsAndConduction";
+
 function App() {
   return (
     <BrowserRouter>
@@ -60,6 +68,14 @@ function App() {
       <Route path="/fixit/furnitures" element={<Furnitures/>} />
       <Route path="/fixit/loosenails" element={<LooseNails/>} />
       <Route path="/fixit/creakingsound" element={<CreakingSound/>} />
+      <Route path="/fixit/sport" element={<Sport/>} />
+      <Route path="/fixit/laundry" element={<Laundry/>} />
+      <Route path="/fixit/dermits" element={<Dermits/>} />
+      <Route path="/fixit/waterstains" element={<WaterStains/>} />
+      <Route path="/fixit/haireverywhere" element={<HairEverywhere/>} />
+      <Route path="/fixit/dirtywindows" element={<DirtyWindows/>} />
+      <Route path="/termsandconduction" element={<TermsAndConduction/>} />
+      
       <Route path="/userpage" element={<UserPage />} />
     </Routes>
     <Footer />
