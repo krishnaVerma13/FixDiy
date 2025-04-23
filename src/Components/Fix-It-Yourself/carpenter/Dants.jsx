@@ -3,59 +3,91 @@ import React from "react";
 function Dants() {
     return (
         <div>
-            <div className="max-w-3xl mx-auto p-6 bg-white shadow-xl rounded-2xl space-y-6 text-gray-800 text-base sm:text-lg">
-                <h2 className="text-2xl sm:text-3xl font-bold text-green-700">For Dents in Wooden Furniture</h2>
-                <p>Dents are compressed wood fibers that can often be raised back to their original shape.</p>
+            <div className="max-w-5xl mx-auto px-4 py-10 text-gray-800 space-y-10 font-sans">
+      <div className="text-center">
+        <h1 className="text-4xl font-bold mb-3 text-black">🧰 Tools Required</h1>
+        <p className="text-lg text-gray-600 mb-4">Gather these items before you start:</p>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+          {["Cloth or Paper Towel", "Iron", "Olive Oil & Vinegar", "Walnut or Almond", "Wood Markers or Crayons",
+            "Wood Filler or Wax Crayon", "Sanding Block (120-grit)", "Wood Stain or Polish", "Putty Knife",
+            "Soft Cloth", "Paintbrush (Optional)"]
+            .map((tool, i) => (
+              <span key={i} className="bg-black text-white text-sm rounded-full px-3 py-1 text-center">
+                {tool}
+              </span>
+          ))}
+        </div>
+      </div>
 
-                <h3 className="text-xl font-semibold text-green-600 mt-4">Method 1: Steam Treatment (For Unfinished or Lightly Finished Wood)</h3>
-                <ol className="list-decimal pl-6 space-y-1">
-                    <li><span className="font-medium">Dampen the Dent –</span> Place a few drops of water on the dent and let it soak in for a minute.</li>
-                    <li><span className="font-medium">Cover with a Cloth –</span> Use a clean, damp cotton cloth or paper towel over the dent.</li>
-                    <li><span className="font-medium">Apply Heat –</span> Press a warm iron (set to medium heat) over the cloth in circular motions for 10–20 seconds.</li>
-                    <li><span className="font-medium">Repeat if Needed –</span> Check the dent and repeat the process if necessary.</li>
-                    <li><span className="font-medium">Sand & Refinish –</span> Once the dent rises, lightly sand the area and apply matching polish or finish.</li>
-                </ol>
+      {/* Sections */}
+      <div className="space-y-8">
+        <div className="bg-gray-100 p-5 rounded-lg shadow-sm border-l-4 border-black">
+          <h2 className="text-xl font-semibold text-black mb-2">🪵 For Dents in Wooden Furniture</h2>
+          <p className="mb-2">Dents are compressed wood fibers that can often be raised back.</p>
+          <p className="font-semibold mb-1">Method 1: Steam Treatment</p>
+          <ul className="list-disc list-inside ml-4 space-y-1 text-gray-700">
+            <li>Place a few drops of water on the dent, let it soak for a minute.</li>
+            <li>Cover the dent with a damp cloth or paper towel.</li>
+            <li>Use a warm iron (medium heat) over the cloth in circular motion for 10–20 seconds.</li>
+            <li>Repeat as needed. Check progress.</li>
+            <li>Once raised, sand lightly and apply polish or finish.</li>
+          </ul>
+        </div>
 
-                <h2 className="text-2xl sm:text-3xl font-bold text-blue-700 mt-6">For Light Scratches</h2>
-                <p>If the scratch is shallow and does not penetrate deep into the wood:</p>
+        <div className="bg-gray-100 p-5 rounded-lg shadow-sm border-l-4 border-black">
+          <h2 className="text-xl font-semibold text-black mb-2">✍️ For Light Scratches</h2>
+          <p className="font-semibold mb-1">Method 1: Olive Oil & Vinegar</p>
+          <ul className="list-disc list-inside ml-4 text-gray-700">
+            <li>Mix equal parts olive oil and white vinegar.</li>
+            <li>Rub mixture into the scratch using a soft cloth.</li>
+            <li>Let sit for a few minutes, then buff dry.</li>
+          </ul>
 
-                <h3 className="text-xl font-semibold text-blue-600 mt-4">Method 1: Olive Oil & Vinegar</h3>
-                <ul className="list-disc pl-6 space-y-1">
-                    <li>Mix equal parts olive oil and white vinegar.</li>
-                    <li>Apply it to the scratch using a soft cloth and rub it in.</li>
-                    <li>Let it sit for a few minutes and buff it with a dry cloth.</li>
-                </ul>
+          <p className="font-semibold mt-4 mb-1">Method 2: Walnut or Almond</p>
+          <ul className="list-disc list-inside ml-4 text-gray-700">
+            <li>Rub a walnut or almond directly over the scratch.</li>
+            <li>Natural oils help conceal the mark.</li>
+          </ul>
 
-                <h3 className="text-xl font-semibold text-blue-600 mt-4">Method 2: Walnut or Almond Rub</h3>
-                <ul className="list-disc pl-6 space-y-1">
-                    <li>Take a walnut or almond and rub it over the scratch.</li>
-                    <li>The natural oils will darken the scratch, making it less visible.</li>
-                </ul>
+          <p className="font-semibold mt-4 mb-1">Method 3: Commercial Markers or Crayons</p>
+          <ul className="list-disc list-inside ml-4 text-gray-700">
+            <li>Choose a color that matches your wood.</li>
+            <li>Fill in the scratch and gently buff.</li>
+          </ul>
+        </div>
 
-                <h3 className="text-xl font-semibold text-blue-600 mt-4">Method 3: Commercial Wood Markers or Crayons</h3>
-                <ul className="list-disc pl-6 space-y-1">
-                    <li>Use a furniture touch-up marker or crayon that matches the wood color.</li>
-                    <li>Fill in the scratch and buff with a soft cloth.</li>
-                </ul>
+        <div className="bg-gray-100 p-5 rounded-lg shadow-sm border-l-4 border-black">
+          <h2 className="text-xl font-semibold text-black mb-2">🪚 For Deep Scratches</h2>
+          <p className="font-semibold mb-1">Method 1: Wood Filler or Wax</p>
+          <ul className="list-disc list-inside ml-4 text-gray-700">
+            <li>Use a filler or wax that matches the wood.</li>
+            <li>Fill the scratch, smooth it out, let dry, and buff.</li>
+          </ul>
 
-                <h2 className="text-2xl sm:text-3xl font-bold text-red-700 mt-6">For Deep Scratches</h2>
-                <p>If the scratch exposes raw wood beneath:</p>
+          <p className="font-semibold mt-4 mb-1">Method 2: Sanding & Refinishing</p>
+          <ul className="list-disc list-inside ml-4 text-gray-700">
+            <li>Lightly sand the scratch area.</li>
+            <li>Apply wood stain or polish to match furniture.</li>
+            <li>Let dry and buff smooth.</li>
+          </ul>
+        </div>
+      </div>
 
-                <h3 className="text-xl font-semibold text-red-600 mt-4">Method 1: Wood Filler or Wax</h3>
-                <ul className="list-disc pl-6 space-y-1">
-                    <li>Use wood filler or wax crayon in a matching color.</li>
-                    <li>Apply it to the scratch and smooth it out.</li>
-                    <li>Let it dry, then buff the surface.</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-red-600 mt-4">Method 2: Sanding & Refinishing</h3>
-                <ul className="list-disc pl-6 space-y-1">
-                    <li>Lightly sand the area around the scratch.</li>
-                    <li>Apply wood stain or polish that matches the rest of the furniture.</li>
-                    <li>Let it dry and buff for a smooth finish.</li>
-                </ul>
-            </div>
-
+      {/* Safety Tips */}
+      <div className="bg-black text-white p-6 rounded-xl shadow-md">
+        <h2 className="text-2xl font-bold mb-4 text-white">🦺 Safety Tips</h2>
+        <ul className="list-disc list-inside space-y-1 text-gray-100 pl-4">
+          <li>Wear Safety Glasses</li>
+          <li>Use Gloves</li>
+          <li>Work in a Well-Ventilated Area</li>
+          <li>Avoid Hot Surfaces</li>
+          <li>Test Products First</li>
+          <li>Keep Tools and Materials Organized</li>
+          <li>Properly Dispose of Used Cloths</li>
+          <li>Use Appropriate Sanding Techniques</li>
+        </ul>
+      </div>
+    </div>
         </div>
     )
 }

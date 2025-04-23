@@ -7,6 +7,7 @@ import slow from "../../assets/HomeImg/Plumber/SlowDrainage.webp"
 import stu from "../../assets/HomeImg/house-cleaning/stubbornspts.webp"
 import stain from "../../assets/HomeImg/house-cleaning/waterstains.webp"
 import hair from "../../assets/HomeImg/house-cleaning/pethair.webp"
+import term from "../../assets/HomeImg/house-cleaning/termits.webp"
 import { useNavigate } from "react-router-dom";
 
 function HouseCleaning() {
@@ -26,8 +27,8 @@ function HouseCleaning() {
                                 <p className="text-4xl font-semibold">1. stubborn spots on carpet</p>
                             </div>
                             <div className="w-full flex justify-center  space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/sport") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/sport") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -37,15 +38,15 @@ function HouseCleaning() {
                 </div>
 
                 {/* Clogged shower Head  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">2. Laundry </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/laundry") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/laundry") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -54,33 +55,33 @@ function HouseCleaning() {
                     </div>
                 </div>
                 {/*Clogged Sink  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">3. Dermits</p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/dermits") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => { window.scrollTo(0,0) , navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/dermits") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
                     <div className="w-full px-5  flex justify-end items-center">
-                        <img src={sink} className="w-1/2 h-52 rounded-lg" />
+                        <img src={term} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
 
                 {/*Change sink pipes  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">4. Hard water stains</p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/waterstains") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => { window.scrollTo(0,0) , navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/waterstains") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -89,15 +90,15 @@ function HouseCleaning() {
                     </div>
                 </div>
                 {/*Slow Drainage  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">5. Pet hair everywhere? </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/haireverywhere") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/haireverywhere") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -105,15 +106,15 @@ function HouseCleaning() {
                         <img src={hair} className="w-1/2 h-52 rounded-lg" />
                     </div>
                 </div>
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">6. Dirty opaque windows</p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/dirtywindows") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/dirtywindows") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>

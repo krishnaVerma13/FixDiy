@@ -1,48 +1,51 @@
-import { useNavigate } from "react-router-dom";
-import { Link } from "react-router-dom";
-import { FaUser, FaLock } from "react-icons/fa";
-import { LoginUserFetcher } from "../Features/User/Login";
-import { useDispatch, useSelector } from "react-redux";
-import bg from "../assets/logbg.jpg";
-import {React,useState } from "react";
+// import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import { FaUser, FaLock } from 'react-icons/fa';
+import { LoginUserFetcher } from '../Features/User/Login';
+import { useDispatch } from 'react-redux';
+import bg from '../assets/logbg.jpg';
+import {  useState } from 'react';
 function Login() {
-const navigator = useNavigate();
-const dispatch=useDispatch();
-const [form,setForm]=useState({
-  "email":"",
-  "password":""
-})
-const submit=(e)=>{
-  setForm({
-    ...form,
-    [e.target.name]:e.target.value
-  })
-}
-const handelSubmit=(e)=>{
-  e.preventDefault();
-  // console.log(form)
-  dispatch(LoginUserFetcher(form)).then((result)=>{
-    // console.log(result)
-    if(result.payload.accessToken){
-      // console.log("success")
-      localStorage.setItem("tkn",result.payload.accessToken)
-      localStorage.setItem("LogedIn",true)
-      window.location.href="/"
-    }
-    else{
-      // console.log("fail")
-      alert("Invalid Credentials")
-      setForm({
-        "email":"",
-        "password":""
-      })
-
-    }
-  })
-}
-    return (
-        <div className="pt-20 bg-[#F8DEBB]">
-        <div className="flex justify-center items-center min-h-screen bg-cover bg-center" style={{ backgroundImage: `url(${bg})` }}>
+  // const navigator = useNavigate();
+  const dispatch = useDispatch();
+  const [form, setForm] = useState({
+    email: '',
+    password: '',
+  });
+  const submit = (e) => {
+    setForm({
+      ...form,
+      [e.target.name]: e.target.value,
+    });
+  };
+  const handelSubmit = (e) => {
+    e.preventDefault();
+    // console.log(form)
+    dispatch(LoginUserFetcher(form)).then((result) => {
+      console.log(result);
+      console.log(result.payload.tkn);
+      if (result.payload.tkn) {
+        console.log("success")
+        localStorage.setItem('uid', result.payload.data._id);
+        localStorage.setItem('tkn', result.payload.accessToken);
+        localStorage.setItem('LogedIn', true);
+        window.location.href = '/';
+      } else {
+        // console.log("fail")
+        alert('Invalid Credentials');
+        setForm({
+          email: '',
+          password: '',
+        });
+      }
+    });
+  };
+  return (
+    <div className="pt-20 bg-[#F8DEBB]">
+      <div
+        className="flex justify-center items-center min-h-screen bg-cover bg-center"
+        style={{ backgroundImage:` url(${bg}) `}}
+      >
         <div className="w-full max-w-md bg-opacity-20 border-2 border-white/20 backdrop-blur-lg shadow-lg text-white rounded-xl p-10">
           <form onSubmit={handelSubmit}>
             <h1 className="text-3xl text-center mb-8">Login</h1>
@@ -83,15 +86,17 @@ const handelSubmit=(e)=>{
             </div>
 
             <div className="text-center mt-8">
-              <p>
-                Don't have an account? <Link to="/signup" className="font-semibold hover:underline">Register</Link>
+              <p>Don't have an account?
+                <Link to="/signup" className="font-semibold hover:underline">
+                  Register
+                </Link>
               </p>
             </div>
           </form>
         </div>
       </div>
-      </div>
-    )
+    </div>
+  );
 }
 
 export default Login;

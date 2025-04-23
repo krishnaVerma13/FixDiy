@@ -35,10 +35,10 @@ function Home() {
         return () => clearInterval(interval);
     }, [texts.length]);
 
-    return (<>
+    return (<div className="bg-gray-100 h-full pb-10">
         {/* Top banner */}
         <div className="w-full h-1/2 bg-[#A5A7A4] flex items-center justify-center ">
-            <img src={mbanner} className="w-full  blur-sm  " />
+            <img src={mbanner} className="w-full  blur-[3px]  " />
             <div className="bg-orange-200 w-full h-[400px] opacity-30 absolute bottom-28"></div>
             <div className="absolute text-center text-white space-y-5">
                 <p className="text-9xl text-black font-semibold tracking-widest hover:cursor-default ">FIX DIY</p>
@@ -225,7 +225,7 @@ function Home() {
             </div>
 
         </div>
-    </>
+    </div>
     )
 }
 

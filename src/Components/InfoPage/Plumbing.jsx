@@ -16,15 +16,15 @@ function Plumbing() {
 
             <div className="space-y-10">
                 {/* Leak tap */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100 ">
                     <div className="flex justify-start ">
                         <div className="space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">1. Fixing a Leaky or Dripping Tap</p>
                             </div>
                             <div className="w-full flex justify-center  space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/leaktap") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/leaktap") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -34,15 +34,15 @@ function Plumbing() {
                 </div>
 
                 {/* Clogged shower Head  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">2. Clogged shower Head </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/shower") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/shower") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -51,15 +51,15 @@ function Plumbing() {
                     </div>
                 </div>
                 {/*Clogged Sink  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">3. Clogged Sink </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/sink") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => { window.scrollTo(0,0) , navigate("/fixit/sink") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -69,15 +69,15 @@ function Plumbing() {
                 </div>
 
                 {/*Change sink pipes  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">4. Change sink pipes </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/sinkpipe") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/sinkpipe") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>
@@ -86,15 +86,15 @@ function Plumbing() {
                     </div>
                 </div>
                 {/*Slow Drainage  */}
-                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20">
+                <div className="w-full h-64 border rounded-md shadow-md grid grid-cols-2 p-5 my-20 hover:bg-slate-100">
                     <div className=" flex justify-start  ">
                         <div className="w-full space-y-14  px-5 py-10" >
                             <div>
                                 <p className="text-4xl font-semibold">5. Slow Drainage </p>
                             </div>
                             <div className="w-full flex justify-center space-x-10">
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/appointment") }}>Book an appointment</button>
-                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl" onClick={() => { navigate("/fixit/slowdeainage") }}>Fix it Yourself </button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/appointment") }}>Book an appointment</button>
+                                <button className="bg-blue-400 px-5 py-2 font-semibold text-white rounded-xl hover:bg-blue-500" onClick={() => {window.scrollTo(0,0) ,  navigate("/fixit/slowdeainage") }}>Fix it Yourself </button>
                             </div>
                         </div>
                     </div>

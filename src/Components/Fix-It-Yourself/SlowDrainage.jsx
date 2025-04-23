@@ -2,7 +2,7 @@ import React from "react";
 
 function SlowDrainage (){
     return(<>
-      <div className="max-w-4xl mx-auto p-6 bg-white shadow-lg rounded-2xl">
+      <div className="p-6 bg-gradient-to-r from-blue-100 to-blue-50 rounded-2xl shadow-lg max-w-4xl mx-auto mt-10">
       <h1 className="text-3xl font-bold text-center mb-8 text-blue-600">🛠 Slow Drainage Fix Guide</h1>
 
       <section className="space-y-6">

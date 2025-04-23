@@ -9,6 +9,7 @@ import { RegisterUserFetcher } from "../Features/User/Register";
 function SignUp() { 
     const navigator = useNavigate();
     const dispatch=useDispatch()
+   
     const [form,setForm]=useState({})
     const submit=(e)=>{
         setForm({
@@ -21,14 +22,26 @@ function SignUp() {
         // console.log(form)
         dispatch(RegisterUserFetcher(form)).then((result)=>{
             console.log(result)
+                navigator("/login")
+                alert("User Created Successfully")
+            // if(result.payload.status===200){
+            // }
+            // else{
+            //     alert("User already exists")
+            // }
         })
     }
     return (
-        <div className="pt-20 bg-[#F8DEBB]">
+        <div className="p-20 bg-[#F8DEBB]">
         <div className="w-full h-screen flex justify-center items-center bg-cover bg-center" style={{ backgroundImage: `url(${bg})` }}>
         <div className="w-full max-w-md bg-opacity-20 border-2 border-white/20 backdrop-blur-lg shadow-lg text-white rounded-xl p-8">
             <div className="w-full h-full flex flex-col justify-center items-center">
                 <p className="text-xl font-semibold mb-8">Sign Up</p>
+                <div className="grid grid-cols-2 gap-4 mb-8 items-center">
+                    <a className="text-blue-700 font-bold text-lg" >User</a>
+                    {/* <p>||</p> */}
+                    <a href="/serviceprovider">Service Provider</a>
+                </div>
                 
                 <form className="w-full" onSubmit={handleSubmit}>
                     <div className="relative w-full mb-6">

@@ -20,7 +20,7 @@ function Header() {
             <nav  >
                 <div className="w-full flex items-center justify-between p-4">
                     <div className="px-4 ">
-                        <p className="text-4xl font-bold text-nowrap hover:cursor-pointer" onClick={() => navigator("/")}>FIX DIY</p>
+                        <p className="text-4xl font-bold text-nowrap hover:cursor-pointer " onClick={() => navigator("/")}>FIX DIY</p>
                         {/* <img src={Logo} className="w-32" /> */}
                     </div>
                     <div className="flex">

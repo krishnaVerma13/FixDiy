@@ -36,6 +36,13 @@ import WaterStains from "./Components/Fix-It-Yourself/housecleaning/WaterStains"
 import HairEverywhere from "./Components/Fix-It-Yourself/housecleaning/HairEverywhere";
 import DirtyWindows from "./Components/Fix-It-Yourself/housecleaning/DirtyWindows";
 import TermsAndConduction from "./Pages/TermsAndConduction";
+import ServiceProvider from "./Pages/ServiceProvider";
+import AdminLogin from "./admin/page/AdminLogin";
+import AdminHomePg from "./admin/page/AdminHomePg";
+import UserTable from "./admin/components/tables/UserTable";
+import BookingTable from "./admin/components/tables/BookingTable";
+import ServiceProviderTable from "./admin/components/tables/ServiceProviderTable";
+import MessageTable from "./admin/components/tables/MessageTable";
 
 function App() {
   return (
@@ -48,6 +55,7 @@ function App() {
       <Route path="/services" element={<Services />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
+      <Route path="/serviceprovider" element={<ServiceProvider />} />
       <Route path="/plumbing" element={<Plumbing />} />
       <Route path="/electrician" element={<Electrician />} />
       <Route path="/carpenting" element={<Carpenting />} />
@@ -75,6 +83,12 @@ function App() {
       <Route path="/fixit/haireverywhere" element={<HairEverywhere/>} />
       <Route path="/fixit/dirtywindows" element={<DirtyWindows/>} />
       <Route path="/termsandconduction" element={<TermsAndConduction/>} />
+      <Route path="/adminlogin" element={<AdminLogin />} />
+      <Route path="/adminhomepg" element={<AdminHomePg />} />
+      <Route path="/adminhomepg/usertable" element={<UserTable />} />
+      <Route path="/adminhomepg/bookingtable" element={<BookingTable />} />
+      <Route path="/adminhomepg/serviceprovidertable" element={<ServiceProviderTable />} />
+      <Route path="/adminhomepg/messagetable" element={<MessageTable />} />
       
       <Route path="/userpage" element={<UserPage />} />
     </Routes>
