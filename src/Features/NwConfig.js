@@ -1,4 +1,12 @@
 export const API_Url="http://localhost:5000"
 export const register="/api/users/register"
 export const login="/api/users/login"
+export const getallusers="/api/users/findalluser"
 export const finuserbyid = '/api/users/finduser';
+export const sendmessage="/api/contact/newmessage"
+export const registerserviceprovider="/api/service/register"
+export const loginserviceprovider="/api/service/login"
+export const bookappointment="/api/booking/createnew"
+export const FinAllbookappointment="/api/booking/findAllbooking"
+export const findAllServices="/api/service/findAllSps"
+export const findAllContacts="/api/contact/getallmessage"

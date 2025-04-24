@@ -4,7 +4,7 @@ import { FaUser, FaEnvelope, FaPhone, FaLock } from 'react-icons/fa'
 import bg from "../assets/logbg.jpg";
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { RegisterUserFetcher } from "../Features/User/Register";
+import { RegisterServiceProviderFetcher } from "../Features/ServiceProvider/RegisterProvider";
 import { FaHouse } from "react-icons/fa6";
 
 function ServiceProvider() { 
@@ -19,9 +19,22 @@ function ServiceProvider() {
     }
     const handleSubmit=(e)=>{
         e.preventDefault()
-        // console.log(form)
-        dispatch(RegisterUserFetcher(form)).then((result)=>{
-            console.log(result)
+        console.log(form)
+        dispatch(RegisterServiceProviderFetcher(form)).then((result)=>{
+            // console.log(result)
+            if(result.payload._id){
+                alert("Registration Successful")
+                navigator("/login")
+                window.scrollTo(0,0)
+            }
+            else{
+                alert("Email or Phone No. already exists")
+                setForm({
+                    ...form,
+                    email:"",
+                    phone:""
+                })
+            }
         })
     }
     return (
@@ -42,8 +55,9 @@ function ServiceProvider() {
                             type="text"
                             placeholder="Name"
                             required
-                            name="username"
+                            name="spname"
                             onChange={submit}
+                            value={form.spname}
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"
                         />
                         <FaUser className="absolute right-4 top-1/2 transform -translate-y-1/2 text-lg" />
@@ -56,6 +70,7 @@ function ServiceProvider() {
                             required
                             name="email"
                             onChange={submit}
+                            value={form.email}
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"
                         />
                         <FaEnvelope className="absolute right-4 top-1/2 transform -translate-y-1/2 text-lg" />
@@ -68,6 +83,7 @@ function ServiceProvider() {
                             required
                             name="phone"
                             onChange={submit}
+                            value={form.phone}
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"
                         />
                         <FaPhone className="absolute right-4 top-1/2 transform -translate-y-1/2 text-lg" />
@@ -78,7 +94,8 @@ function ServiceProvider() {
                             type="text"
                             placeholder="Address"
                             required
-                            name="address"
+                            name="addres"
+                            value={form.addres}
                             onChange={submit}
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"
                         />
@@ -94,7 +111,7 @@ function ServiceProvider() {
                             onChange={submit}
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"
                         /> */}
-                        <select className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white" >
+                        <select className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white" onChange={submit} name="service">
                             <option value="" className="text-black">Select your service</option>
                             <option value="plumber" className="text-black">Plumber</option>
                             <option value="electrician" className="text-black">Electrician</option>
@@ -110,6 +127,7 @@ function ServiceProvider() {
                             placeholder="Password"
                             name="password"
                             required
+                            value={form.password}
                             onChange={submit}
                             
                             className="w-full h-12 bg-transparent border-2 border-white/20 rounded-full text-sm px-6 pr-12 focus:outline-none placeholder-white"

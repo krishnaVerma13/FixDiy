@@ -1,7 +1,10 @@
 import React from "react";
 import { useState } from "react";
+import { CreateNewAppointment } from "../../Features/BookApointment/CreateAppointment";
+import { useDispatch } from 'react-redux';
 
 function Appointment () {
+  const dispatch = useDispatch();
     const [formData, setFormData] = useState({
         name: '',
         email: '',
@@ -9,21 +12,48 @@ function Appointment () {
         service: '',
         date: '',
         time: '',
-        address: '',
+        addres: '',
       });
     
       const handleChange = (e) => {
-        const { name, value } = e.target;
         setFormData({
           ...formData,
-          [name]: value,
-        });
+          [e.target.name]: e.target.value,
+        })
       };
     
       const handleSubmit = (e) => {
         e.preventDefault();
         // Handle form submission, e.g., send data to an API
-        console.log('Form Data Submitted:', formData);
+        // console.log('Form Data Submitted:', formData);
+        dispatch(CreateNewAppointment(formData)).then((result)=>{
+          console.log(result)
+          if(result.payload._id){
+            alert("Appointment Booked Successfully")
+            setFormData({
+              name: '',
+              email: '',
+              phone: '',
+              service: '',
+              date: '',
+              time: '',
+              addres: '',
+            })
+          }
+          else{
+            alert("Failed to Book Appointment Email And number Already Exist")
+            setFormData({
+              name: '',
+              email: '',
+              phone: '',
+              service: '',
+              date: '',
+              time: '',
+              addres: '',
+            })
+          }
+        })
+
       };
     return(<>
        <div className="min-h-screen flex items-center justify-center bg-gray-50 py-10   ">
@@ -135,8 +165,8 @@ function Appointment () {
             </label>
             <textarea
               id="address"
-              name="address"
-              value={formData.address}
+              name="addres"
+              value={formData.addres}
               onChange={handleChange}
               className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
               rows="3"

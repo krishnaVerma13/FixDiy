@@ -2,6 +2,7 @@
 import { Link } from 'react-router-dom';
 import { FaUser, FaLock } from 'react-icons/fa';
 import { LoginUserFetcher } from '../Features/User/Login';
+import { LoginServiceProviderFetcher } from '../Features/ServiceProvider/LoginServiceProvider';
 import { useDispatch } from 'react-redux';
 import bg from '../assets/logbg.jpg';
 import {  useState } from 'react';
@@ -30,13 +31,29 @@ function Login() {
         localStorage.setItem('tkn', result.payload.accessToken);
         localStorage.setItem('LogedIn', true);
         window.location.href = '/';
-      } else {
+      }
+       else {
         // console.log("fail")
-        alert('Invalid Credentials');
-        setForm({
-          email: '',
-          password: '',
-        });
+        dispatch(LoginServiceProviderFetcher(form)).then((result)=>{
+          // console.log(result);
+          if (result.payload.tkn) {
+            console.log("success")
+            localStorage.setItem('uid', result.payload.data._id);
+            localStorage.setItem('tkn', result.payload.accessToken);
+            localStorage.setItem('ServiceProviderLogedIn', true);
+            localStorage.setItem('LogedIn', true);
+            window.location.href = '/';
+          }
+          else{
+          alert('Invalid Credentials');
+          setForm({
+            email: '',
+            password: '',
+          });
+          }
+        })
+        
+        
       }
     });
   };
