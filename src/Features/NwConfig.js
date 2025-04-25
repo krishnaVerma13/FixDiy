@@ -1,4 +1,5 @@
-export const API_Url="http://localhost:5000"
+// export const API_Url="http://localhost:5000"
+export const API_Url="https://fixdiy-be.onrender.com"
 export const register="/api/users/register"
 export const login="/api/users/login"
 export const getallusers="/api/users/findalluser"
