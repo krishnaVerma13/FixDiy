@@ -49,6 +49,13 @@ function Sinkpipe(){
           ))}
         </ul>
       </section>
+      <div className="my-8 ">
+          <p className="text-2xl font-semibold">Lost in the process? Let our step-by-step videos light the way!</p>
+          <a 
+          href="https://youtu.be/c7UmMN9_Bys?si=ph5By2gkOUXenUm-" 
+          className="text-blue-500 text-lg font-semibold hover:underline " >
+           https://youtu.be/c7UmMN9_Bys?si=ph5By2gkOUXenUm-</a>
+        </div>
     </div>
     </>)
 }

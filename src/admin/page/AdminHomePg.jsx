@@ -1,32 +1,54 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import { User, MessageCircle, CalendarCheck, Shield } from 'lucide-react';
 
 function AdminHomePg() {
   const navigate = useNavigate();
+
+  const cards = [
+    {
+      title: 'User Table',
+      icon: <User size={48} />,
+      color: 'from-purple-500 to-indigo-600',
+      route: '/adminhomepg/usertable',
+    },
+    {
+      title: 'Service Providers',
+      icon: <Shield size={48} />,
+      color: 'from-green-500 to-emerald-600',
+      route: '/adminhomepg/serviceprovidertable',
+    },
+    {
+      title: 'Message Inbox',
+      icon: <MessageCircle size={48} />,
+      color: 'from-pink-500 to-rose-600',
+      route: '/adminhomepg/messagetable',
+    },
+    {
+      title: 'Booking Table',
+      icon: <CalendarCheck size={48} />,
+      color: 'from-yellow-400 to-orange-500',
+      route: '/adminhomepg/bookingtable',
+    },
+  ];
   return (
-    <div>
-      <div className="flex justify-center my-10 ">
-        <p className="text-3xl font-bold">Admin Page </p>
+    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-white py-10">
+      <div className="text-center mb-12">
+        <h1 className="text-5xl font-extrabold text-gray-800 drop-shadow-md">Admin Dashboard</h1>
+        <p className="text-lg text-gray-600 mt-2">Welcome! Select a section to manage</p>
       </div>
-      <div className="flex  justify-center  container p-5 w-full">
-        <div className="space-y-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 space-x-20 ">
-          <div onClick={()=>{navigate('/adminhomepg/usertable')}} className="w-96 h-96 rounded-lg shadow-md bg-slate-500 flex justify-center items-center ">
-            <p className="text-3xl font-bold">User table !! </p>
+
+      <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
+        {cards.map((card, index) => (
+          <div
+            key={index}
+            onClick={() => navigate(card.route)}
+            className={`cursor-pointer group rounded-2xl shadow-xl p-10 bg-gradient-to-br ${card.color} text-white transform hover:scale-105 transition duration-300 ease-in-out flex flex-col items-center justify-center`}
+          >
+            <div className="mb-4">{card.icon}</div>
+            <h2 className="text-2xl font-bold group-hover:underline">{card.title}</h2>
           </div>
-          <div onClick={()=>{navigate('/adminhomepg/serviceprovidertable')}} className="w-96 h-96 rounded-lg shadow-md bg-zinc-600 flex justify-center items-center">
-            <p className="text-3xl font-bold">Service provider</p>
-          </div>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 space-x-20 ">
-          <div onClick={()=>{navigate('/adminhomepg/messagetable')}} className="w-96 h-96 rounded-lg shadow-md bg-red-400 flex justify-center items-center ">
-            <p className="text-3xl font-bold">Message inbox !! </p>
-          </div>
-          <div onClick={()=>{navigate('/adminhomepg/bookingtable')}} className="w-96 h-96 rounded-lg shadow-md bg-orange-400 flex justify-center items-center">
-            <p className="text-3xl font-bold">Booking table</p>
-          </div>
-        </div>
-        </div>
+        ))}
       </div>
     </div>
   );

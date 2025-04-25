@@ -66,6 +66,16 @@ function CloggedShower (){
           <li>Wipe the nozzles weekly to prevent buildup.</li>
         </ul>
       </section>
+
+      <div className="my-8 ">
+          <p className="text-2xl font-semibold">Lost in the process? Let our step-by-step videos light the way!</p>
+          <a 
+          href="https://youtu.be/J7uwCSF8Ym0?si=QteQIiPlOi5nKQi2" 
+          className="text-blue-500 text-lg font-semibold hover:underline " >
+           https://youtu.be/J7uwCSF8Ym0?si=QteQIiPlOi5nKQi2
+           </a>
+        </div>
+
     </div>
     </div>
     </>)

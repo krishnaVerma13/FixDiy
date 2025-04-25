@@ -129,9 +129,9 @@ function TermsAndConduction() {
             <h2 className="text-xl font-semibold">15. Contact Information</h2>
             <p>
               If you have questions, contact us at:
-              <br />Email: [Your Email Address]
-              <br />Phone: [Your Phone Number]
-              <br />Address: [Your Company Address]
+              <br />Email: fixdiy@gmail.com
+              <br />Phone: 9988776655
+              <br />Address: Medicaps university, Indore
             </p>
           </div>
   

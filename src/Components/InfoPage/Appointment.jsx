@@ -56,134 +56,127 @@ function Appointment () {
 
       };
     return(<>
-       <div className="min-h-screen flex items-center justify-center bg-gray-50 py-10   ">
-      <form onSubmit={handleSubmit} className="bg-white p-6 rounded-lg shadow-sm w-full max-w-md border border-gray-100">
-        <h2 className="text-2xl font-semibold mb-6 text-gray-800 text-center">Book a Home Service</h2>
-        
-        <div className="space-y-4">
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="name">
-              Full Name
-            </label>
-            <input
-              type="text"
-              id="name"
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              placeholder="John Doe"
-              required
-            />
-          </div>
+       <div className="min-h-screen flex items-center justify-center bg-gray-100 py-12 px-4">
+  <form
+    onSubmit={handleSubmit}
+    className="bg-white p-8 rounded-xl shadow-lg w-full max-w-md border border-gray-200"
+  >
+    <h2 className="text-2xl font-semibold mb-6 text-center text-gray-800">
+      Book a Home Service
+    </h2>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="email">
-              Email
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              placeholder="johndoe@example.com"
-              required
-            />
-          </div>
+    <div className="space-y-5">
+      {/* Name */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+        <input
+          type="text"
+          name="name"
+          value={formData.name}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          placeholder="John Doe"
+          required
+        />
+      </div>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="phone">
-              Phone Number
-            </label>
-            <input
-              type="tel"
-              id="phone"
-              name="phone"
-              value={formData.phone}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              placeholder="+123 456 7890"
-              required
-            />
-          </div>
+      {/* Email */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
+        <input
+          type="email"
+          name="email"
+          value={formData.email}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          placeholder="you@example.com"
+          required
+        />
+      </div>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="service">
-              Service Type
-            </label>
-            <select
-              id="service"
-              name="service"
-              value={formData.service}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              required
-            >
-              <option value="">Select a service</option>
-              <option value="cleaning">Cleaning</option>
-              <option value="plumbing">Plumbing</option>
-              <option value="electrical">Electrical</option>
-              <option value="carpentry">Carpentry</option>
-            </select>
-          </div>
+      {/* Phone */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+        <input
+          type="tel"
+          name="phone"
+          value={formData.phone}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          placeholder="+91 9876543210"
+          required
+        />
+      </div>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="date">
-              Date
-            </label>
-            <input
-              type="date"
-              id="date"
-              name="date"
-              value={formData.date}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              required
-            />
-          </div>
+      {/* Service Type */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Service Type</label>
+        <select
+          name="service"
+          value={formData.service}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          required
+        >
+          <option value="">Select a service</option>
+          <option value="cleaning">Cleaning</option>
+          <option value="plumbing">Plumbing</option>
+          <option value="electrical">Electrical</option>
+          <option value="carpentry">Carpentry</option>
+        </select>
+      </div>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="time">
-              Time
-            </label>
-            <input
-              type="time"
-              id="time"
-              name="time"
-              value={formData.time}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              required
-            />
-          </div>
+      {/* Date */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Date</label>
+        <input
+          type="date"
+          name="date"
+          value={formData.date}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          required
+        />
+      </div>
 
-          <div>
-            <label className="block text-sm text-gray-600 mb-1" htmlFor="address">
-              Address
-            </label>
-            <textarea
-              id="address"
-              name="addres"
-              value={formData.addres}
-              onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-gray-400 transition-all"
-              rows="3"
-              placeholder="Enter your full address"
-              required
-            />
-          </div>
+      {/* Time */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Time</label>
+        <input
+          type="time"
+          name="time"
+          value={formData.time}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          required
+        />
+      </div>
 
-          <button
-            type="submit"
-            className="w-full bg-gray-800 text-white py-2 px-4 rounded-lg hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 transition-all"
-          >
-            Book Appointment
-          </button>
-        </div>
-      </form>
+      {/* Address */}
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-1">Address</label>
+        <textarea
+          name="addres"
+          value={formData.addres}
+          onChange={handleChange}
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none transition-all"
+          rows="3"
+          placeholder="Your complete address"
+          required
+        />
+      </div>
+
+      {/* Submit Button */}
+      <button
+        type="submit"
+        className="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition-all font-medium shadow-sm"
+      >
+        Book Appointment
+      </button>
     </div>
+  </form>
+</div>
+
     </>)
 }
 

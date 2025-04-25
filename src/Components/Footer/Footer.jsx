@@ -16,14 +16,13 @@ const footerData = {
         {info:"Home", url:"/"},
         {info:"About Us", url:"/about"},
         {info:"Contact", url:"/contact"},
-        {info:"Help Center", url:"/comming_soon"},
+        
     ],
     information: [
-        {info:"Shipping", url:"/shipping"},
-        {info:"Cancellation", url:"/cancellation"},
+       
         {info:"Privacy", url:"/privacy_policy"},
-        {info:"Return Policy", url:"/return_policy"},
-        {info:"Terms & Conditions", url:"/terms_and_condition"}
+       
+        {info:"Terms & Conditions", url:"/termsandconduction"}
     ],
        
     socialLinks: [
